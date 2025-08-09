@@ -6,8 +6,8 @@ This project provides a simple MCP server for interacting with the Intervals.icu
 
 1.  Clone this repository:
     ```bash
-    git clone https://github.com/your-username/intervals-icu-server.git
-    cd intervals-icu-server
+    git clone https://github.com/your-username/intervals-icu-mcp.git
+    cd intervals-icu-mcp
     ```
 
 2.  Install the required dependencies:
@@ -19,12 +19,12 @@ This project provides a simple MCP server for interacting with the Intervals.icu
 
 1.  Open your Gemini CLI settings file (`~/.gemini/settings.json`).
 
-2.  Add the following to the `mcpServers` section, replacing `/path/to/intervals-icu-server` with the actual path to the cloned repository:
+2.  Add the following to the `mcpServers` section, replacing `/path/to/intervals-icu-mcp` with the actual path to the cloned repository:
 
     ```json
     "intervals_icu": {
         "command": "fastmcp",
-        "args": ["run", "/path/to/intervals-icu-server/intervals_server.py:mcp"]
+        "args": ["run", "/path/to/intervals-icu-mcp/intervals_server.py:mcp"]
     }
     ```
 
